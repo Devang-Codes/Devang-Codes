@@ -103,10 +103,10 @@ alt="GitHub Streak" />
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Devang-Codes&theme=radical&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies" />
+<img src="https://github-profile-trophy-liard-delta.vercel.app/?username=Devang-Codes&theme=radical&no-frame=true&no-bg=true&margin-w=8"
+alt="Devang's GitHub Trophies" />
 
 </div>
-
 ## 📈 Profile Visitors
 
 <div align="center">
