@@ -27,6 +27,19 @@ I enjoy building practical applications, exploring intelligent technologies, and
 - **Artificial Intelligence Intern — CodSoft**
 - **Web Development Intern — TechnoHacks**
 - **Web Development Intern — SQROCK IT SOLUTION**
+  
+## 🌟 Open Source & Community
+
+### 🏅 Elite Coders Winter of Code 2027 (ECWoC'27)
+**Shortlisted Contributor — Elite Coders**
+
+- Selected for the **Contributor role** in Elite Coders Winter of Code 2027.
+- Preparing to contribute to open-source projects through collaborative development, Git/GitHub workflows, and community participation.
+- Contribution period begins: **January 16, 2027**.
+- Looking forward to collaborating with developers, improving real-world projects, and strengthening my open-source development skills.
+
+🔗 [Official ECWoC 2027 Website](https://winterofcode.xyz/) · [Contributor Dashboard](https://winterofcode.xyz/profile?role=contributor) · [Contributor Badge](https://drive.google.com/file/d/1x_y2JqYwGZX_RVnQ_GlEN9QucRYPyFVX/view?usp=sharing)
+
 
 ## 🚀 Featured Projects
 
