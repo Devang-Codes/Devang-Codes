@@ -87,11 +87,11 @@ I enjoy building practical applications, exploring intelligent technologies, and
 <div align="center">
 
 <img height="165"
-src="https://github-readme-stats.vercel.app/api?username=Devang-Codes&show_icons=true&theme=radical&hide_border=true"
+src="https://github-stats-extended.vercel.app/api?username=Devang-Codes&show_icons=true&theme=radical&hide_border=true"
 alt="Devang's GitHub Stats" />
 
 <img height="165"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devang-Codes&layout=compact&theme=radical&hide_border=true"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=Devang-Codes&layout=compact&theme=radical&hide_border=true"
 alt="Most Used Languages" />
 
 <img src="https://streak-stats.demolab.com?user=Devang-Codes&theme=radical&hide_border=true"
